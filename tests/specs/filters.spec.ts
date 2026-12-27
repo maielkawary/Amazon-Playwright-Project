@@ -5,7 +5,7 @@ let amazonHomePage: AmazonHomePage;
 
 test.beforeEach(async ({ page }) => {
   amazonHomePage = new AmazonHomePage(page);
-  await page.goto(amazonHomePage.pageUrl);
+  //await page.goto(amazonHomePage.pageUrl);  already done in Config file
   await amazonHomePage.searchByProductName(amazonHomePage.searchProduct);
 });
 

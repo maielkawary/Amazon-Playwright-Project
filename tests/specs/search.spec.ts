@@ -5,7 +5,7 @@ let amazonHomePage: AmazonHomePage;
 
 test.beforeEach(async ({ page }) => {
   amazonHomePage = new AmazonHomePage(page);
-  await page.goto(amazonHomePage.pageUrl);
+  //await page.goto(amazonHomePage.pageUrl);
 });
 
 test('Search By Enter', async () => {

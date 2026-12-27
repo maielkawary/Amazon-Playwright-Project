@@ -8,7 +8,7 @@ let homePageNavBar: HomePageNavBar;
 test.beforeEach(async ({ page }) => {
   amazonHomePage = new AmazonHomePage(page);
   homePageNavBar = new HomePageNavBar(page);
-  await page.goto(amazonHomePage.pageUrl);
+  //await page.goto(amazonHomePage.pageUrl);
 });
 
 test('Change Language From Nav Bar with submit', async () => {
